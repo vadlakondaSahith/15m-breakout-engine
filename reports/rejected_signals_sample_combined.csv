@@ -1,0 +1,4 @@
+timestamp_ist,instrument,regime,option_type,fvg_id,entry_index_price,stage,reason
+2025-01-14 10:01:00,NIFTY,BULLISH_BREAKOUT,CE,2,23627.00,RISK_MANAGER,Duplicate-entry protection: an open position already exists
+2025-01-14 10:05:00,NIFTY,BULLISH_BREAKOUT,CE,5,23647.00,RISK_MANAGER,Duplicate-entry protection: an open position already exists
+2025-01-14 10:06:00,NIFTY,BULLISH_BREAKOUT,CE,6,23652.00,RISK_MANAGER,Duplicate-entry protection: an open position already exists

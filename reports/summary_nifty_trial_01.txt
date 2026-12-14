@@ -1,0 +1,109 @@
+====================================================================
+  NIFTY 50 & SENSEX 15m ORB + 1m FVG BACKTEST PERFORMANCE REPORT
+====================================================================
+
+*** WARNING: SYNTHETIC SAMPLE DATA USED ***
+These results were generated on synthetic sample market data solely
+for pipeline verification. They do NOT represent real strategy performance.
+
+Execution Mode: MIXED (Options Premium + Signal-Only Index Trades)
+
+Instrument: NIFTY | 1m Bars: 1125 | Sessions w/ OR: 3 | FVGs Detected: 22 | Trades: 5 | Rejected Signals: 3
+
+  [OVERALL PERFORMANCE]
+    Trades: 5 (Wins: 4, Losses: 1, Breakeven: 0, Win Rate: 80.00%)
+    Options-Backed Trades (3 trades, Win Rate: 100.00%):
+      Options P&L (INR): Gross Profit=2504.95, Gross Loss=0.00, Charges=195.05, Net Profit=2504.95
+      Avg Win=834.98 INR, Avg Loss=0.00 INR, Max Drawdown=0.00 INR
+      Profit Factor=999.99, Avg R:R=0.00, Expectancy=834.98 INR
+    Underlying Index Points (5 trades, Signal-Only Trades=2):
+      Net=74.00 pts (Gross+=84.00, Gross-=10.00, Max DD=10.00 pts)
+      Avg Win=21.00 pts, Avg Loss=10.00 pts, Profit Factor=8.40, Expectancy=14.80 pts
+    Streaks: Max Consec Wins=3, Max Consec Losses=1
+
+--- Breakdown By Option Type ---
+  [CE (Bullish)]
+    Trades: 4 (Wins: 3, Losses: 1, Breakeven: 0, Win Rate: 75.00%)
+    Options-Backed Trades (2 trades, Win Rate: 100.00%):
+      Options P&L (INR): Gross Profit=1670.42, Gross Loss=0.00, Charges=129.58, Net Profit=1670.42
+      Avg Win=835.21 INR, Avg Loss=0.00 INR, Max Drawdown=0.00 INR
+      Profit Factor=999.99, Avg R:R=0.00, Expectancy=835.21 INR
+    Underlying Index Points (4 trades, Signal-Only Trades=2):
+      Net=54.00 pts (Gross+=64.00, Gross-=10.00, Max DD=10.00 pts)
+      Avg Win=21.33 pts, Avg Loss=10.00 pts, Profit Factor=6.40, Expectancy=13.50 pts
+    Streaks: Max Consec Wins=3, Max Consec Losses=1
+  [PE (Bearish)]
+    Trades: 1 (Wins: 1, Losses: 0, Breakeven: 0, Win Rate: 100.00%)
+    Options-Backed Trades (1 trades, Win Rate: 100.00%):
+      Options P&L (INR): Gross Profit=834.53, Gross Loss=0.00, Charges=65.47, Net Profit=834.53
+      Avg Win=834.53 INR, Avg Loss=0.00 INR, Max Drawdown=0.00 INR
+      Profit Factor=999.99, Avg R:R=0.00, Expectancy=834.53 INR
+    Streaks: Max Consec Wins=1, Max Consec Losses=0
+
+--- Breakdown By Instrument ---
+  [NIFTY 50]
+    Trades: 5 (Wins: 4, Losses: 1, Breakeven: 0, Win Rate: 80.00%)
+    Options-Backed Trades (3 trades, Win Rate: 100.00%):
+      Options P&L (INR): Gross Profit=2504.95, Gross Loss=0.00, Charges=195.05, Net Profit=2504.95
+      Avg Win=834.98 INR, Avg Loss=0.00 INR, Max Drawdown=0.00 INR
+      Profit Factor=999.99, Avg R:R=0.00, Expectancy=834.98 INR
+    Underlying Index Points (5 trades, Signal-Only Trades=2):
+      Net=74.00 pts (Gross+=84.00, Gross-=10.00, Max DD=10.00 pts)
+      Avg Win=21.00 pts, Avg Loss=10.00 pts, Profit Factor=8.40, Expectancy=14.80 pts
+    Streaks: Max Consec Wins=3, Max Consec Losses=1
+  [SENSEX]
+    Trades: 0 (Wins: 0, Losses: 0, Breakeven: 0, Win Rate: 0.00%)
+    Underlying Index Points (0 trades):
+      Net=0.00 pts (Gross+=0.00, Gross-=0.00, Max DD=0.00 pts)
+      Avg Win=0.00 pts, Avg Loss=0.00 pts, Profit Factor=0.00, Expectancy=0.00 pts
+    Streaks: Max Consec Wins=0, Max Consec Losses=0
+
+--- Breakdown By Setup Type ---
+  [Standard Breakout]
+    Trades: 4 (Wins: 3, Losses: 1, Breakeven: 0, Win Rate: 75.00%)
+    Options-Backed Trades (2 trades, Win Rate: 100.00%):
+      Options P&L (INR): Gross Profit=1670.42, Gross Loss=0.00, Charges=129.58, Net Profit=1670.42
+      Avg Win=835.21 INR, Avg Loss=0.00 INR, Max Drawdown=0.00 INR
+      Profit Factor=999.99, Avg R:R=0.00, Expectancy=835.21 INR
+    Underlying Index Points (4 trades, Signal-Only Trades=2):
+      Net=54.00 pts (Gross+=64.00, Gross-=10.00, Max DD=10.00 pts)
+      Avg Win=21.33 pts, Avg Loss=10.00 pts, Profit Factor=6.40, Expectancy=13.50 pts
+    Streaks: Max Consec Wins=3, Max Consec Losses=1
+  [Failed Breakout Reversal]
+    Trades: 1 (Wins: 1, Losses: 0, Breakeven: 0, Win Rate: 100.00%)
+    Options-Backed Trades (1 trades, Win Rate: 100.00%):
+      Options P&L (INR): Gross Profit=834.53, Gross Loss=0.00, Charges=65.47, Net Profit=834.53
+      Avg Win=834.53 INR, Avg Loss=0.00 INR, Max Drawdown=0.00 INR
+      Profit Factor=999.99, Avg R:R=0.00, Expectancy=834.53 INR
+    Streaks: Max Consec Wins=1, Max Consec Losses=0
+
+--- Breakdown By FVG Entry Sequence ---
+  [First Entry on FVG]
+    Trades: 4 (Wins: 3, Losses: 1, Breakeven: 0, Win Rate: 75.00%)
+    Options-Backed Trades (2 trades, Win Rate: 100.00%):
+      Options P&L (INR): Gross Profit=1669.74, Gross Loss=0.00, Charges=130.26, Net Profit=1669.74
+      Avg Win=834.87 INR, Avg Loss=0.00 INR, Max Drawdown=0.00 INR
+      Profit Factor=999.99, Avg R:R=0.00, Expectancy=834.87 INR
+    Underlying Index Points (4 trades, Signal-Only Trades=2):
+      Net=54.00 pts (Gross+=64.00, Gross-=10.00, Max DD=10.00 pts)
+      Avg Win=21.33 pts, Avg Loss=10.00 pts, Profit Factor=6.40, Expectancy=13.50 pts
+    Streaks: Max Consec Wins=2, Max Consec Losses=1
+  [Second Entry (Re-entry) on FVG]
+    Trades: 1 (Wins: 1, Losses: 0, Breakeven: 0, Win Rate: 100.00%)
+    Options-Backed Trades (1 trades, Win Rate: 100.00%):
+      Options P&L (INR): Gross Profit=835.21, Gross Loss=0.00, Charges=64.79, Net Profit=835.21
+      Avg Win=835.21 INR, Avg Loss=0.00 INR, Max Drawdown=0.00 INR
+      Profit Factor=999.99, Avg R:R=0.00, Expectancy=835.21 INR
+    Streaks: Max Consec Wins=1, Max Consec Losses=0
+
+--- Simulation Integrity Counters ---
+  Target Conflicts Reported: 3
+  Conservative Intrabar SL Assumptions: 0
+
+--- Monthly Performance ---
+  2025-01 | Trades=5 | Win%=80.0 | IndexPts=74.00 | NetINR=2504.95
+
+--- Daily Performance ---
+  2025-01-14 | Trades=3 | Win%=100.0 | IndexPts=64.00 | NetINR=1670.42
+  2025-01-15 | Trades=2 | Win%=50.0 | IndexPts=10.00 | NetINR=834.53
+====================================================================

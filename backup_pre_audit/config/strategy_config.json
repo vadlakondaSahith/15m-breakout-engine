@@ -1,0 +1,48 @@
+{
+  "session": {
+    "timezone": "Asia/Kolkata",
+    "session_start": "09:15",
+    "session_end": "15:30",
+    "opening_range_minutes": 15,
+    "confirmation_timeframe_minutes": 1,
+    "last_entry_time": "15:00",
+    "eod_square_off_time": "15:20",
+    "timestamp_convention": "BAR_OPEN",
+    "input_tz_offset_minutes": 330
+  },
+  "fvg": {
+    "min_fvg_points": 0.5,
+    "max_entries_per_fvg": 2,
+    "count_only_winning_entries_toward_cap": false,
+    "require_fvg_after_breakout": true,
+    "invalidate_fvg_on_regime_change": true
+  },
+  "stops_and_targets": {
+    "structural_sl_buffer_points": 0.0,
+    "option_sl_points": 7.5,
+    "option_target_points": 12.5,
+    "target_policy": "OPTION_PREMIUM_PRIORITY",
+    "sl_policy": "BOTH_ACTIVE_FIRST_HIT",
+    "require_previous_session_target": false,
+    "conservative_intrabar_execution": true
+  },
+  "failed_breakout": {
+    "enable_failed_breakout": true,
+    "failure_condition": "STOP_LOSS_EXECUTED"
+  },
+  "risk": {
+    "max_daily_loss": 5000.0,
+    "max_daily_index_points_loss": 150.0,
+    "max_trades_per_day": 6,
+    "max_consecutive_losses": 3,
+    "position_sizing_mode": "FIXED_LOTS",
+    "fixed_lots": 1,
+    "risk_per_trade": 1500.0,
+    "max_lots": 10,
+    "prevent_duplicate_entries": true
+  },
+  "data": {
+    "duplicate_timestamp_policy": "KEEP_FIRST",
+    "reports_dir": "reports"
+  }
+}

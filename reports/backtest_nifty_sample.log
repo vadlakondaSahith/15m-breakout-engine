@@ -1,0 +1,13 @@
+[INFO] [Backtester] NIFTY Trade #1 OPENED [BULLISH_BREAKOUT] NIFTY_2025-01-16_23600_CE lots=1 idx_entry=23620 idx_sl=23608 fvg_id=1 (entry #1) opt_entry=120.5 opt_sl=113 opt_tp=133
+[INFO] [Backtester] NIFTY Trade #1 CLOSED (OPTION_TARGET) mode=OPTIONS_PREMIUM idx_pts=24 net_inr=835.212 [CONFLICT: Option premium target hit while index structural target not yet reached (policy=OPTION_PREMIUM_PRIORITY)]
+[INFO] [Backtester] NIFTY Trade #2 OPENED [BULLISH_BREAKOUT] NIFTY_2025-01-16_23600_CE lots=1 idx_entry=23622 idx_sl=23608 fvg_id=1 (entry #2) opt_entry=120.5 opt_sl=113 opt_tp=133
+[INFO] [RiskManager] Signal rejected at 2025-01-14 10:01:00: Duplicate-entry protection: an open position already exists
+[INFO] [Backtester] NIFTY Trade #2 CLOSED (OPTION_TARGET) mode=OPTIONS_PREMIUM idx_pts=20 net_inr=835.212 [CONFLICT: Option premium target hit while index structural target not yet reached (policy=OPTION_PREMIUM_PRIORITY)]
+[INFO] [Backtester] NIFTY Trade #3 OPENED [BULLISH_BREAKOUT] NIFTY_2025-01-16_23600_CE lots=1 idx_entry=23642 idx_sl=23634 fvg_id=4 (entry #1) opt_entry=132.5 opt_sl=125 opt_tp=145
+[INFO] [RiskManager] Signal rejected at 2025-01-14 10:05:00: Duplicate-entry protection: an open position already exists
+[INFO] [RiskManager] Signal rejected at 2025-01-14 10:06:00: Duplicate-entry protection: an open position already exists
+[INFO] [Backtester] NIFTY Trade #3 CLOSED (EOD_SQUARE_OFF) mode=OPTIONS_PREMIUM idx_pts=20 net_inr=159.386
+[INFO] [Backtester] NIFTY Trade #4 OPENED [BULLISH_BREAKOUT] NIFTY_2025-01-16_23600_CE lots=1 idx_entry=23638 idx_sl=23628 fvg_id=1 (entry #1) opt_entry=125.5 opt_sl=118 opt_tp=138
+[INFO] [Backtester] NIFTY Trade #4 CLOSED (OPTION_SL) mode=OPTIONS_PREMIUM idx_pts=-12 net_inr=-663.657
+[INFO] [Backtester] NIFTY Trade #5 OPENED [BULLISH_FAILED_BREAKOUT] NIFTY_2025-01-16_23600_PE lots=1 idx_entry=23581 idx_sl=23594 fvg_id=2 (entry #1) opt_entry=125.5 opt_sl=118 opt_tp=138
+[INFO] [Backtester] NIFTY Trade #5 CLOSED (OPTION_TARGET) mode=OPTIONS_PREMIUM idx_pts=20 net_inr=834.528 [CONFLICT: Option premium target hit while index structural target not yet reached (policy=OPTION_PREMIUM_PRIORITY)]

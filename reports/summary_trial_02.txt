@@ -1,0 +1,72 @@
+====================================================================
+  NIFTY 50 & SENSEX 15m ORB + 1m FVG BACKTEST PERFORMANCE REPORT
+====================================================================
+Instrument: NIFTY | 1m Bars: 37185 | Sessions w/ OR: 103 | FVGs Detected: 6 | Trades: 0 | Rejected Signals: 0
+
+  [OVERALL PERFORMANCE]
+    Trades: 0 (Wins: 0, Losses: 0, Breakeven: 0, Win Rate: 0.00%)
+    Underlying Index Points (0 trades):
+      Net=0.00 pts (Gross+=0.00, Gross-=0.00, Max DD=0.00 pts)
+      Avg Win=0.00 pts, Avg Loss=0.00 pts, Profit Factor=0.00, Expectancy=0.00 pts
+    Streaks: Max Consec Wins=0, Max Consec Losses=0
+
+--- Breakdown By Option Type ---
+  [CE (Bullish)]
+    Trades: 0 (Wins: 0, Losses: 0, Breakeven: 0, Win Rate: 0.00%)
+    Underlying Index Points (0 trades):
+      Net=0.00 pts (Gross+=0.00, Gross-=0.00, Max DD=0.00 pts)
+      Avg Win=0.00 pts, Avg Loss=0.00 pts, Profit Factor=0.00, Expectancy=0.00 pts
+    Streaks: Max Consec Wins=0, Max Consec Losses=0
+  [PE (Bearish)]
+    Trades: 0 (Wins: 0, Losses: 0, Breakeven: 0, Win Rate: 0.00%)
+    Underlying Index Points (0 trades):
+      Net=0.00 pts (Gross+=0.00, Gross-=0.00, Max DD=0.00 pts)
+      Avg Win=0.00 pts, Avg Loss=0.00 pts, Profit Factor=0.00, Expectancy=0.00 pts
+    Streaks: Max Consec Wins=0, Max Consec Losses=0
+
+--- Breakdown By Instrument ---
+  [NIFTY 50]
+    Trades: 0 (Wins: 0, Losses: 0, Breakeven: 0, Win Rate: 0.00%)
+    Underlying Index Points (0 trades):
+      Net=0.00 pts (Gross+=0.00, Gross-=0.00, Max DD=0.00 pts)
+      Avg Win=0.00 pts, Avg Loss=0.00 pts, Profit Factor=0.00, Expectancy=0.00 pts
+    Streaks: Max Consec Wins=0, Max Consec Losses=0
+  [SENSEX]
+    Trades: 0 (Wins: 0, Losses: 0, Breakeven: 0, Win Rate: 0.00%)
+    Underlying Index Points (0 trades):
+      Net=0.00 pts (Gross+=0.00, Gross-=0.00, Max DD=0.00 pts)
+      Avg Win=0.00 pts, Avg Loss=0.00 pts, Profit Factor=0.00, Expectancy=0.00 pts
+    Streaks: Max Consec Wins=0, Max Consec Losses=0
+
+--- Breakdown By Setup Type ---
+  [Standard Breakout]
+    Trades: 0 (Wins: 0, Losses: 0, Breakeven: 0, Win Rate: 0.00%)
+    Underlying Index Points (0 trades):
+      Net=0.00 pts (Gross+=0.00, Gross-=0.00, Max DD=0.00 pts)
+      Avg Win=0.00 pts, Avg Loss=0.00 pts, Profit Factor=0.00, Expectancy=0.00 pts
+    Streaks: Max Consec Wins=0, Max Consec Losses=0
+  [Failed Breakout Reversal]
+    Trades: 0 (Wins: 0, Losses: 0, Breakeven: 0, Win Rate: 0.00%)
+    Underlying Index Points (0 trades):
+      Net=0.00 pts (Gross+=0.00, Gross-=0.00, Max DD=0.00 pts)
+      Avg Win=0.00 pts, Avg Loss=0.00 pts, Profit Factor=0.00, Expectancy=0.00 pts
+    Streaks: Max Consec Wins=0, Max Consec Losses=0
+
+--- Breakdown By FVG Entry Sequence ---
+  [First Entry on FVG]
+    Trades: 0 (Wins: 0, Losses: 0, Breakeven: 0, Win Rate: 0.00%)
+    Underlying Index Points (0 trades):
+      Net=0.00 pts (Gross+=0.00, Gross-=0.00, Max DD=0.00 pts)
+      Avg Win=0.00 pts, Avg Loss=0.00 pts, Profit Factor=0.00, Expectancy=0.00 pts
+    Streaks: Max Consec Wins=0, Max Consec Losses=0
+  [Second Entry (Re-entry) on FVG]
+    Trades: 0 (Wins: 0, Losses: 0, Breakeven: 0, Win Rate: 0.00%)
+    Underlying Index Points (0 trades):
+      Net=0.00 pts (Gross+=0.00, Gross-=0.00, Max DD=0.00 pts)
+      Avg Win=0.00 pts, Avg Loss=0.00 pts, Profit Factor=0.00, Expectancy=0.00 pts
+    Streaks: Max Consec Wins=0, Max Consec Losses=0
+
+--- Simulation Integrity Counters ---
+  Target Conflicts Reported: 0
+  Conservative Intrabar SL Assumptions: 0
+====================================================================
