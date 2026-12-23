@@ -1,0 +1,5 @@
+test,data,unit,trades,win_rate_pct,net_points,profit_factor,avg_win_pts,avg_loss_pts,expectancy_pts,max_drawdown_pts,pf_2015_2019,pf_2020_2024,pf_after_0p5pt_cost,pf_after_1pt_cost
+"Base: FVG stop, PDH/PDL target",NIFTY 1-min 2015-01-09 to 2024-01-25,"index points, before costs",4943,20.6,3689,1.21,20.66,-4.43,0.75,-519,1.21,1.22,1.06,0.94
+Fixed SL 10 / TP 10,NIFTY 1-min 2015-01-09 to 2024-01-25,"index points, before costs",11343,50.8,1779,1.03,9.98,-9.97,0.16,-814,1.06,1.0,0.93,0.84
+Fixed SL 10 / TP 12.5,NIFTY 1-min 2015-01-09 to 2024-01-25,"index points, before costs",10787,45.7,2963,1.05,12.44,-9.95,0.27,-780,1.08,1.02,0.96,0.88
+Fixed SL 10 / TP 15,NIFTY 1-min 2015-01-09 to 2024-01-25,"index points, before costs",10342,41.7,4116,1.07,14.85,-9.96,0.4,-755,1.1,1.04,0.98,0.91
